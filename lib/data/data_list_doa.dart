@@ -238,6 +238,41 @@ List<Map<String, String>> getDoaList(String category) {
           'reference': 'Hadist Riwayat At-Tirmizi'
         },
       ];
+    case "Kebaikan & Keberkahan":
+      return[
+        {
+          'image': 'asset/image/love.png',
+          'title': 'Doa Mohon Kebaikan Dunia dan Akhirat',
+          'arabicText':
+          'رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارُِ',
+          'translation': 'Ya Tuhan kami, berikanlah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab api neraka',
+          'reference': 'Doa ini sangat terkenal dan sering dibaca karena merupakan salah satu doa yang paling sering dipanjatkan oleh Rasulullah saw. (HR. Bukhari dan Muslim).'
+        },
+        {
+          'image': 'asset/image/love.png',
+          'title': 'Doa Mohon Ampunan Dosa',
+          'arabicText':
+          'اَللَّهُمَّ إِنِّيْ ظَلَمْتُ نَفْسِيْ ظُلْمًا كَثِيْرًا، وَلَا يَغْفِرُ الذُّنُوْبَ إِلَّا أَنْتَ، فَاغْفِرْ لِيْ مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِيْ، إِنَّكَ أَنْتَ الْغَفُوْرُ الرَّحِيْمُُِ',
+          'translation': 'Ya Allah, sesungguhnya aku telah menzalimi diriku sendiri dengan kezaliman yang besar. Dan tidak ada yang mengampuni dosa selain Engkau. Maka ampunilah aku dengan pengampunan dari sisi-Mu dan rahmatilah aku. Sesungguhnya Engkau adalah Maha Pengampun lagi Maha Penyayang.',
+          'reference': 'Doa ini diajarkan oleh Rasulullah saw. kepada Abu Bakar ash-Shiddiq r.a. (HR. Bukhari dan Muslim).'
+        },
+        {
+          'image': 'asset/image/love.png',
+          'title': 'Doa Mohon Ketetapan Hati',
+          'arabicText':
+          'يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَُُِ',
+          'translation': 'Wahai Dzat yang membolak-balikkan hati, tetapkanlah hatiku di atas agama-Mu',
+          'reference': 'Doa ini adalah salah satu doa yang paling sering diucapkan oleh Rasulullah saw. karena Beliau menyadari hati manusia bisa berubah-ubah (HR. Tirmidzi dan Ahmad).'
+        },
+        {
+          'image': 'asset/image/love.png',
+          'title': 'Doa untuk Kedua Orang Tua',
+          'arabicText':
+          'رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا',
+          'translation': 'Ya Tuhanku, ampunilah aku dan kedua orang tuaku, serta sayangilah mereka sebagaimana mereka menyayangiku di waktu aku masih kecil.',
+        'reference': 'Doa ini terdapat dalam Al-Quran, surat Al-Isra ayat 24, yang merupakan perintah untuk berbakti dan mendoakan orang tua.'
+        },
+      ];
     default:
       return [];
   }

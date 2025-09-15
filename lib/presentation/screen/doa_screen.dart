@@ -121,13 +121,13 @@ class DoaScreen extends StatelessWidget {
                       }
                   ),
                   CardDoa(
-                      image: "asset/image/ic_doa_etika_baik.png",
+                      image: "asset/image/love.png",
                       title: "Kebaikan & Keberkahan",
                       onTap: (){
                         Navigator.push(
                             context,
                             MaterialPageRoute(
-                                builder: (context) => DoaListScreen(category: 'Etika Baik')
+                                builder: (context) => DoaListScreen(category: 'Kebaikan & Keberkahan')
                             )
                         );
                       }

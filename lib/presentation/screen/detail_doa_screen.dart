@@ -94,7 +94,7 @@ class DetailDoaScreen extends StatelessWidget {
                 SizedBox(height: 26,),
                 Text(
                   reference,
-                  textAlign: TextAlign.center,
+                  textAlign: TextAlign.center, 
                   style: TextStyle(
                   fontSize: 14,
                   fontFamily: "PoppinsRegular",
